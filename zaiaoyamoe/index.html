@@ -1,0 +1,1027 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aoya.moe官网_次元插画与周边_数字艺术社区</title>
+<meta name="description" content="aoya.moe官网是面向次元插画与数字艺术的创作社区，提供插画作品展示、原创角色设定、周边衍生品、投稿合作与创作者访谈内容，欢迎加入。">
+<meta name="keywords" content="aoya.moe官网,次元插画,数字艺术,原创角色,插画社区,周边衍生品">
+<meta name="author" content="aoya.moe">
+<meta property="og:title" content="aoya.moe官网_次元插画与周边_数字艺术社区">
+<meta property="og:description" content="aoya.moe官网是面向次元插画与数字艺术的创作社区，提供插画作品展示、原创角色设定、周边衍生品、投稿合作与创作者访谈内容。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3c5dd8;
+  --brand-deep:#26399a;
+  --brand-soft:#e8ecfb;
+  --accent:#ef6f8e;
+  --accent-soft:#fdeaf0;
+  --ink:#1b2033;
+  --ink-2:#4a5273;
+  --ink-3:#7a819b;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:.9rem;
+  --shadow:0 6px 24px rgba(40,55,120,.08);
+  --shadow-lg:0 18px 48px rgba(40,55,120,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:.35rem}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:-.01em;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:.7rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(60,93,216,.35);
+}
+.nav{margin-left:auto}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:.6rem;padding:.42rem .66rem;font-size:1.05rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .72rem;border-radius:.6rem;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;transition:.2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand-soft);color:var(--brand-deep)}
+.header-cta{
+  margin-left:.5rem;background:var(--brand);color:#fff;border:none;
+  padding:.55rem 1rem;border-radius:.7rem;font-weight:700;font-size:.92rem;
+  cursor:pointer;transition:.2s;box-shadow:0 4px 14px rgba(60,93,216,.3);
+}
+.header-cta:hover{background:var(--brand-deep);transform:translateY(-1px)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef1fe 0%,#f6f7fc 45%,#fdeef3 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-10vw;top:-8vw;width:42vw;height:42vw;
+  background:radial-gradient(circle at 30% 30%,rgba(60,93,216,.18),rgba(239,111,142,.14) 55%,transparent 70%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:.3rem .8rem;border-radius:99px;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.9rem,4.6vw,3.05rem);line-height:1.24;
+  margin:.9rem 0 .8rem;letter-spacing:-.02em;
+}
+h1 span{color:var(--brand)}
+.hero p{color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.09rem);margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  padding:.72rem 1.3rem;border-radius:.75rem;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(60,93,216,.32)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--ink-3)}
+.hero-media{
+  border-radius:1.4rem;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:6px solid #fff;transform:rotate(1.1deg);transition:.5s;
+}
+.hero-media:hover{transform:rotate(0deg) scale(1.015)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.4rem,6vw,4.4rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.9rem}
+.section-head h2{
+  font-size:clamp(1.45rem,3vw,2.05rem);line-height:1.3;margin:.35rem 0 .6rem;letter-spacing:-.01em;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{
+  color:var(--brand);font-weight:800;font-size:.83rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.alt{background:#fff}
+
+/* ---------- filters ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.5rem;
+}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.66rem .9rem .66rem 2.3rem;border-radius:.7rem;
+  border:1px solid var(--line);background:#fff;font-size:.94rem;font-family:inherit;color:var(--ink);
+  transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);outline:none}
+.search-box::before{
+  content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-3);font-size:1.1rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:99px;font-size:.86rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.86rem;color:var(--ink-3);margin-bottom:1rem;min-height:1.4em}
+.filter-hint strong{color:var(--brand-deep)}
+
+/* ---------- cards ---------- */
+.grid{
+  display:grid;gap:1.3rem;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d2f2}
+.card-media{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,32,51,.78);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:99px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.4}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--ink-3)}
+.card-foot{
+  display:flex;align-items:center;gap:.5rem;padding-top:.6rem;
+  border-top:1px solid var(--line);margin-top:.3rem;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);border-radius:99px;padding:.32rem .7rem;
+  font-size:.82rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c33b5e}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- about / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:1.1rem;box-shadow:var(--shadow-lg)}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.about-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:#fff;
+  border:1px solid var(--line);border-radius:.8rem;padding:.8rem .95rem;
+  font-size:.93rem;color:var(--ink-2);
+}
+.about-list strong{color:var(--ink);display:block}
+.dot{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:.45rem;
+  background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;
+  font-size:.85rem;font-weight:800;
+}
+
+/* ---------- timeline / news ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.news{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:.8rem;padding:1.05rem 1.1rem;transition:.25s;
+}
+.news:hover{border-left-color:var(--accent);box-shadow:var(--shadow);transform:translateX(3px)}
+.news time{font-size:.8rem;color:var(--ink-3);font-weight:700;letter-spacing:.04em}
+.news h3{font-size:1.02rem;margin:.35rem 0 .45rem}
+.news p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- quotes ---------- */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.quote{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  position:relative;transition:.28s;
+}
+.quote:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px)}
+.quote::before{
+  content:"“";font-size:3rem;color:var(--brand-soft);position:absolute;top:.1rem;right:.9rem;
+  line-height:1;font-family:Georgia,serif;
+}
+.quote p{font-size:.94rem;color:var(--ink-2);margin:0 0 .9rem}
+.who{display:flex;align-items:center;gap:.65rem}
+.who img{width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover}
+.who b{display:block;font-size:.92rem}
+.who span{font-size:.8rem;color:var(--ink-3)}
+.who button{
+  margin-left:auto;border:none;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:.5rem;padding:.3rem .6rem;font-size:.78rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:.2s;
+}
+.who button:hover{background:var(--brand);color:#fff}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q span{color:var(--brand);font-size:1.15rem;transition:transform .25s}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.05rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* ---------- cta ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,#6a4fd0);
+  color:#fff;border-radius:1.5rem;padding:clamp(1.8rem,5vw,3.2rem);
+  display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .5rem;color:#fff;font-size:clamp(1.4rem,3vw,2rem)}
+.cta p{margin:0;color:rgba(255,255,255,.85);max-width:38em}
+.cta .btn-primary{background:#fff;color:var(--brand-deep)}
+.cta .btn-primary:hover{background:#f0f3ff}
+
+/* ---------- footer ---------- */
+.site-footer{background:#171c2e;color:#b9c0da;padding:clamp(2rem,5vw,3.2rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#b9c0da}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8a92b0;
+}
+.footer-bottom button{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#d7dcee;
+  border-radius:.5rem;padding:.32rem .7rem;font-size:.8rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.footer-bottom button:hover{background:rgba(255,255,255,.18)}
+
+/* ---------- toast / modal / back-to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1b2033;color:#fff;padding:.72rem 1.2rem;border-radius:.7rem;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(23,28,46,.55);display:grid;place-items:center;
+  padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;z-index:210;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{
+  background:#fff;border-radius:1.1rem;padding:1.5rem;max-width:28rem;width:100%;
+  box-shadow:var(--shadow-lg);transform:translateY(1rem);transition:.25s;
+}
+.modal.show .modal-card{transform:translateY(0)}
+.modal-card h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal-card p{font-size:.92rem;color:var(--ink-2);margin:0 0 1.1rem}
+.modal-card textarea{
+  width:100%;min-height:5.4rem;border:1px solid var(--line);border-radius:.7rem;
+  padding:.7rem;font-family:inherit;font-size:.9rem;color:var(--ink);resize:vertical;margin-bottom:.9rem;
+}
+.modal-card textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px var(--brand-soft)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(60,93,216,.4);opacity:0;pointer-events:none;transition:.28s;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{transform:none;max-width:640px}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;margin-left:auto}
+  .header-cta{display:none}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem .9rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+  .site-header{position:sticky}
+  .header-inner{position:relative}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{border-radius:1.1rem}
+  .grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .logo{font-size:1.02rem}
+  .logo-mark{width:1.8rem;height:1.8rem;font-size:.85rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="aoya.moe官网 首页">
+      <span class="logo-mark" aria-hidden="true">模</span>
+      aoya.moe
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">作品展台</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#voices">创作者说</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="topJoinBtn">投稿入口</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>次元插画 · 数字艺术 · 周边衍生</span>
+        <h1 id="hero-title">在 aoya.moe官网，把每一次<span>灵感落笔</span>都变成可以被看见的作品</h1>
+        <p>aoya.moe官网是一个聚焦次元插画与数字艺术的创作社区。这里汇集插画作品展示、原创角色设定、同人创作档案、周边衍生品预售与创作者访谈，让绘制者与欣赏者在同一片画布上相遇，也让稚嫩的草稿有机会成长为代表作。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品展台</a>
+          <a class="btn btn-ghost" href="#about">了解平台理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1.2 万+</b><span>入驻创作者</span></div>
+          <div><b>8.6 万+</b><span>在线作品档案</span></div>
+          <div><b>340+</b><span>原创角色企划</span></div>
+          <div><b>96.4%</b><span>作者满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=900&q=70"
+             alt="aoya.moe官网创作社区中的数字插画创作现场，绘制者正在数位板上完成角色设定"
+             loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="alt" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Works Gallery</span>
+        <h2 id="works-title">作品展台：从草稿到周边的完整创作链条</h2>
+        <p>每一份上传到 aoya.moe官网的作品都可以承载完整的过程记录——线稿、上色、角色设定、版权声明与衍生计划。你可以按题材筛选，也可以直接搜索角色名、画师名或企划代号，快速定位想看的作品。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索作品、角色或创作者…" aria-label="搜索作品、角色或创作者">
+        </div>
+        <div class="tags" id="tagGroup" role="group" aria-label="按题材筛选">
+          <button class="tag" aria-pressed="true" data-tag="all">全部</button>
+          <button class="tag" aria-pressed="false" data-tag="角色设定">角色设定</button>
+          <button class="tag" aria-pressed="false" data-tag="场景插画">场景插画</button>
+          <button class="tag" aria-pressed="false" data-tag="周边衍生">周边衍生</button>
+          <button class="tag" aria-pressed="false" data-tag="同人创作">同人创作</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前展示 <strong>全部</strong> 作品，共 8 件。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="角色设定" data-keywords="星海旅人 角色设定 线稿 设定集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=70"
+                 alt="星海旅人原创角色设定插画，包含服装配饰与配色方案说明" loading="lazy" width="700" height="438">
+            <span class="badge">角色设定</span>
+          </div>
+          <div class="card-body">
+            <h3>星海旅人 · 原创角色设定</h3>
+            <p>一套完整的角色企划档案，包含三视图、服饰纹样拆解与配色逻辑。作者在设定集中记录了从最初的剪影草稿到最终定稿的六次调整，并附上可用于周边打样的纹样矢量源文件说明。</p>
+            <div class="card-meta"><span>作者 沐九</span><span>·</span><span>2026 年 11 月</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="128" aria-label="为星海旅人点赞">♥ <span>128</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏星海旅人">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="场景插画" data-keywords="落日轨交 场景插画 光影 氛围">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=70"
+                 alt="落日轨交主题场景插画，月台与黄昏光影的数字绘画作品" loading="lazy" width="700" height="438">
+            <span class="badge">场景插画</span>
+          </div>
+          <div class="card-body">
+            <h3>落日轨交 · 黄昏月台光影</h3>
+            <p>以城市轨道与黄昏天际线为主题的横构图插画，重点处理逆光下的铁轨反射与车窗倒影。画面使用的渐变映射方法与图层分组策略在作品说明中完全公开，方便初学者复现练习。</p>
+            <div class="card-meta"><span>作者 阿澈</span><span>·</span><span>2026 年 10 月</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="96" aria-label="为落日轨交点赞">♥ <span>96</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏落日轨交">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="周边衍生" data-keywords="亚克力立牌 周边衍生 打样 预售">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=700&q=70"
+                 alt="亚克力立牌周边衍生品实物展示，插画角色被制作成立体摆件" loading="lazy" width="700" height="438">
+            <span class="badge">周边衍生</span>
+          </div>
+          <div class="card-body">
+            <h3>立牌打样日记 · 从图层到实物</h3>
+            <p>记录一次亚克力立牌的完整打样流程：出血预留、白墨铺色、亚克力厚度选择与金属夹配件适配。作者把踩过的三个印刷坑写得很细，对第一次做周边衍生品的新人尤其有用。</p>
+            <div class="card-meta"><span>作者 白鹤</span><span>·</span><span>2026 年 10 月</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="152" aria-label="为立牌打样日记点赞">♥ <span>152</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏立牌打样日记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="同人创作" data-keywords="同人创作 二创 授权 二次创作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?auto=format&fit=crop&w=700&q=70"
+                 alt="同人创作主题插画，两位原创角色在书店中对话的二次创作场景" loading="lazy" width="700" height="438">
+            <span class="badge">同人创作</span>
+          </div>
+          <div class="card-body">
+            <h3>旧书店的第七排 · 二创短篇插画</h3>
+            <p>围绕同人创作授权边界展开的一篇图文记录，作者分享了自己与原作者沟通二创许可的过程，并附上三段不同情绪节奏的分镜插画，探讨同人创作中尊重原著设定的方式。</p>
+            <div class="card-meta"><span>作者 青栎</span><span>·</span><span>2026 年 9 月</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="74" aria-label="为旧书店的第七排点赞">♥ <span>74</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏旧书店的第七排">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="角色设定" data-keywords="机械花灵 角色设定 材质 质感">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516186326322-8b5b0a14f9a1?auto=format&fit=crop&w=700&q=70"
+                 alt="机械花灵角色设定插画，金属与植物材质结合的原创角色半身像" loading="lazy" width="700" height="438">
+            <span class="badge">角色设定</span>
+          </div>
+          <div class="card-body">
+            <h3>机械花灵 · 金属与植物的质感实验</h3>
+            <p>作者用三周时间尝试在同一个角色身上统一机械结构与植物形态的材质表现，详细列出了高光位置、锈迹笔刷与花瓣通透度的处理参数，是硬表面与自然元素混合题材的实用参考。</p>
+            <div class="card-meta"><span>作者 归尘</span><span>·</span><span>2026 年 9 月</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="213" aria-label="为机械花灵点赞">♥ <span>213</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏机械花灵">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="场景插画" data-keywords="雨季天台 场景插画 氛围 构图">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508614999368-9260051292e5?auto=format&fit=crop&w=700&q=70"
+                 alt="雨季天台场景插画，湿润地面反光与远处城市轮廓的数字绘画" loading="lazy" width="700" height="438">
+            <span class="badge">场景插画</span>
+          </div>
+          <div class="card-body">
+            <h3>雨季天台 · 湿地面反光练习</h3>
+            <p>一张强调空气湿度的场景插画，作者把水汽颗粒、地面积水与远景雾化分成四层独立绘制，再逐层降低对比度模拟纵深。作品同时记录了构图从对称到偏心三角的调整过程。</p>
+            <div class="card-meta"><span>作者 林疏</span><span>·</span><span>2026 年 8 月</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="88" aria-label="为雨季天台点赞">♥ <span>88</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏雨季天台">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="周边衍生" data-keywords="画册印刷 周边衍生 装帧 纸张">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=700&q=70"
+                 alt="插画画册周边衍生品装帧展示，摊开的书页呈现数字艺术作品" loading="lazy" width="700" height="438">
+            <span class="badge">周边衍生</span>
+          </div>
+          <div class="card-body">
+            <h3>个人画册装帧笔记</h3>
+            <p>从纸张哑光与亮面选择、锁线胶装与裸背线的耐用度对比，到跨页出血的处理方式，作者把一次画册周边衍生的完整预算与踩坑清单整理成了可复用的表格模板。</p>
+            <div class="card-meta"><span>作者 静川</span><span>·</span><span>2026 年 8 月</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="141" aria-label="为个人画册装帧笔记点赞">♥ <span>141</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏个人画册装帧笔记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="同人创作" data-keywords="同人创作 条漫 脚本 分镜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=70"
+                 alt="同人创作品牌条漫分镜稿，分格画面排列在白纸上的手绘草稿" loading="lazy" width="700" height="438">
+            <span class="badge">同人创作</span>
+          </div>
+          <div class="card-body">
+            <h3>八格短篇 · 条漫分镜试作</h3>
+            <p>一次八格短篇同人创作的分镜实验，作者在文字脚本与成图之间插入第三轮节拍调整，让每一格的停顿都有情绪落点。分镜稿与最终成图并排对照，读起来像一堂压缩的分镜课。</p>
+            <div class="card-meta"><span>作者 星野遥</span><span>·</span><span>2026 年 7 月</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="117" aria-label="为八格短篇点赞">♥ <span>117</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏八格短篇">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有找到匹配的作品，换个关键词或切换题材试试吧。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">About aoya.moe</span>
+        <h2 id="about-title">aoya.moe官网想做的事：让创作过程也能被认真对待</h2>
+        <p>很多插画社区只展示最终成图，但在 aoya.moe官网，我们更希望保留创作过程本身。草稿、失败的分镜、被推翻的配色、一次不成功的打样，都是作品的一部分。它们既是创作者的成长证据，也是后来者可以直接借鉴的经验。</p>
+        <p>平台以次元插画与数字艺术为核心，覆盖角色设定、场景插画、同人创作与周边衍生四条主线。我们为每位创作者提供规范的作品档案结构、清晰的授权标注字段，以及与出版社、周边厂牌对接的合作通道，让线上展示与线下落地之间不再有断层。</p>
+        <ul class="about-list">
+          <li><span class="dot" aria-hidden="true">1</span><span><strong>过程优先的作品档案</strong>每件作品可附线稿、色稿、说明与版权字段，创作链条清晰可查。</span></li>
+          <li><span class="dot" aria-hidden="true">2</span><span><strong>清晰的授权与二创机制</strong>作者可自定义二创许可范围，同人创作边界一目了然。</span></li>
+          <li><span class="dot" aria-hidden="true">3</span><span><strong>周边衍生打样协作</strong>连接打样厂牌与创作者，把数字作品推进到实体衍生品环节。</span></li>
+          <li><span class="dot" aria-hidden="true">4</span><span><strong>创作者扶持计划</strong>面向新人提供编辑推荐位、专题策展与稿酬结算支持。</span></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70"
+             alt="aoya.moe官网创作团队与插画作者围坐讨论角色设定与周边衍生方案" loading="lazy" width="800" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2 id="news-title">平台动态与次元插画行业观察</h2>
+        <p>关于插画大赛、周边衍生预售、平台功能更新与行业趋势的日常记录。aoya.moe官网会持续把这些碎片整理成对创作者真正有用的信息。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>冬季次元插画主题征集启动</h3>
+          <p>本届征集以「冬日街灯」为题，鼓励创作者围绕城市夜景与人物关系展开叙事。入选作品将进入平台专题策展，并获得实体画册收录机会与打样补贴，投稿通道持续开放至明年一月。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          <h3>作品档案新增授权字段</h3>
+          <p>为了进一步厘清同人创作与商业使用之间的界线，作品上传页面新增了授权范围、二次创作许可、署名要求三个字段。作者可随时修改，页面会在显眼位置展示当前授权状态。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>周边衍生打样协作上线</h3>
+          <p>平台与四家亚克力及纸品打样厂牌完成对接，创作者可以直接从作品档案发起打样询价，并查看不同材质的成本区间。第一批参与内测的角色设定企划已完成实物验样。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+          <h3>创作者访谈栏目《落笔之前》开播</h3>
+          <p>栏目聚焦插画创作背后的决策过程，第一期邀请三位长期绘制原创角色的作者，聊了聊如何在系列作品中保持视觉一致性，以及如何判断一张草稿值得推进到成图阶段。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-09">2026 年 10 月 9 日</time>
+          <h3>画布压缩与加载优化说明</h3>
+          <p>作品页图片采用响应式加载与渐进式呈现，移动端首屏加载平均耗时下降明显。创作者上传大尺寸原图时，系统会自动生成多档尺寸以适应不同屏宽，原图仍可完整下载。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-09-20">2026 年 9 月 20 日</time>
+          <h3>秋季主题策展「纸上回声」闭幕</h3>
+          <p>为期三周的策展共收录六十余件场景插画与角色设定作品，专题页面访问量突破平台纪录。多位参与作者在策展期间收到了来自出版与周边方向的合作邀约。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voices-title">创作者的日常与回响</h2>
+        <p>他们在这里发布草稿、修订设定、回应评论，也把一段段真实的创作体感留在了 aoya.moe官网。点击头像旁边的按钮可以查看作者信息。</p>
+      </div>
+      <div class="quote-grid" id="quoteGrid">
+        <article class="quote">
+          <p>以前我的设定稿只存在硬盘里，过两年连自己都忘了当初为什么那样设计。把过程档案放进平台之后，回头翻看会清楚很多，也能给自己的进步找到证据。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="插画作者沐九的肖像照片" loading="lazy" width="120" height="120">
+            <div><b>沐九</b><span>角色设定 · 入驻两年</span></div>
+            <button class="author-btn" data-name="沐九" data-role="角色设定方向创作者" data-desc="擅长原创角色企划与设定集编排，已完成三套完整角色档案，其中两套进入周边衍生打样阶段。">作者信息</button>
+          </div>
+        </article>
+        <article class="quote">
+          <p>我最喜欢的是授权字段这个设计。以前发二创图总担心边界说不清楚，现在作者把许可范围写在明面上，彼此都轻松了很多，讨论也更能集中在画本身。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="插画作者青栎的肖像照片" loading="lazy" width="120" height="120">
+            <div><b>青栎</b><span>同人创作 · 入驻一年</span></div>
+            <button class="author-btn" data-name="青栎" data-role="同人创作与分镜方向创作者" data-desc="专注短篇图文与分镜实验，长期记录二创授权沟通经验，作品以情绪节奏细腻见长。">作者信息</button>
+          </div>
+        </article>
+        <article class="quote">
+          <p>第一张亚克力立牌寄到手上的时候，我把打样过程从头写了一遍。那篇文章后来被很多人收藏，也有几位读者照着做自己的第一件周边衍生，这种感觉很奇妙。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=70" alt="插画作者白鹤的肖像照片" loading="lazy" width="120" height="120">
+            <div><b>白鹤</b><span>周边衍生 · 入驻三年</span></div>
+            <button class="author-btn" data-name="白鹤" data-role="周边衍生与打样方向创作者" data-desc="长期整理实体衍生品的打样参数与成本记录，帮助新人规避印刷与材质方面的常见问题。">作者信息</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于 aoya.moe官网 的常见疑问</h2>
+        <p>创作者与读者最常问到的问题都整理在这里。没有找到答案的话，可以通过页脚的联系方式告诉我们。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在 aoya.moe官网 发布作品需要付费吗？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>个人发布作品完全免费，包括过程档案、授权字段与专题策展投稿。平台仅在周边衍生的打样与预售环节按实际成本结算，不影响作品本身的展示与浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">同人创作与原创角色设定有什么区别？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>原创角色设定指作者完全拥有角色与世界观版权，可自行决定是否开放二创；同人创作则基于已有设定展开。上传时选择对应题材，并如实填写授权字段，系统会在作品页明确展示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品被他人盗用或挪用周边怎么办？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>每件作品都会记录上传时间与作者信息。发现侵权行为可在作品页提交举报，平台会在核实后下架相关内容，并协助作者保留必要的证据材料，用于后续维权。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">打样协作覆盖哪些周边衍生品类？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>目前支持亚克力立牌与挂件、纸质画册与明信片、布艺小物三类。每类都有对应的出血规范与配色提示，创作者可在作品档案中直接发起询价，查看不同材质的成本区间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端浏览体验会受影响吗？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>页面采用响应式设计，作品图片按屏宽提供匹配尺寸，导航在窄屏下折叠为菜单按钮。所有筛选、点赞与收藏操作在移动端均可正常使用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">把下一张草稿，交给 aoya.moe官网</h2>
+          <p>无论你正处在练习期还是已经完成过一套原创角色企划，这里都为你准备了合适的展示位置与同行者。欢迎投稿，也欢迎以读者身份提出你真实的看法——创作从来不是一个人的事。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="joinBtn">前往投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>aoya.moe官网</h3>
+        <p>聚焦次元插画与数字艺术的创作社区，提供作品档案、原创角色设定、同人创作与周边衍生协作服务。我们相信过程同样值得被记录，好的插画从不会被草稿辜负。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#works">作品展台</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#voices">创作者说</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>创作支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#news">打样协作</a></li>
+          <li><a href="#about">授权说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注与联系</h3>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#voices">作者访谈</a></li>
+          <li><a href="#faq">举报与反馈</a></li>
+          <li><a href="#join">合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 aoya.moe官网 · 次元插画与数字艺术创作社区</span>
+      <span>
+        <button id="copyLinkBtn" type="button">复制本页链接</button>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle" hidden>
+  <div class="modal-card">
+    <h3 id="joinModalTitle">投稿入口</h3>
+    <p>简单填写你的作品方向与联系方式，编辑团队会在三个工作日内回复。你的投稿信息仅用于本次沟通。</p>
+    <textarea id="joinText" placeholder="例如：一套四人的原创角色设定，已完成线稿与配色，希望参与冬季主题征集……" aria-label="投稿内容说明"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="joinCancel" type="button">稍后再说</button>
+      <button class="btn btn-primary" id="joinSubmit" type="button">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle" hidden>
+  <div class="modal-card">
+    <h3 id="authorModalTitle">作者信息</h3>
+    <p id="authorModalDesc"></p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="authorModalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "aoya.moe官网",
+      "alternateName": "aoya.moe",
+      "url": "https://aoya.moe/",
+      "description": "aoya.moe官网是面向次元插画与数字艺术的创作社区，提供插画作品展示、原创角色设定、周边衍生品、投稿合作与创作者访谈内容。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "aoya.moe",
+      "url": "https://aoya.moe/",
+      "description": "聚焦次元插画、数字艺术与周边衍生的创作社区平台。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- 当前导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(sec){ io.observe(sec); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 筛选 + 搜索 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('#tagGroup .tag'));
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.getAttribute('data-tag') === activeTag;
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+    var tagName = activeTag === 'all' ? '全部' : activeTag;
+    filterHint.innerHTML = '当前展示 <strong>' + tagName + '</strong> 题材' + (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + '，共 ' + visible + ' 件作品。';
+  }
+
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagButtons.forEach(function(b){ b.setAttribute('aria-pressed', String(b === btn)); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var numEl = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已为这件作品点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* ---------- 作者信息弹窗 ---------- */
+  var authorModal = document.getElementById('authorModal');
+  var authorModalTitle = document.getElementById('authorModalTitle');
+  var authorModalDesc = document.getElementById('authorModalDesc');
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      authorModalTitle.textContent = btn.getAttribute('data-name') + ' · ' + btn.getAttribute('data-role');
+      authorModalDesc.textContent = btn.getAttribute('data-desc');
+      authorModal.classList.add('show');
+    });
+  });
+  document.getElementById('authorModalClose').addEventListener('click', function(){
+    authorModal.classList.remove('show');
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal) authorModal.classList.remove('show');
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var joinModal = document.getElementById('joinModal');
+  function openJoin(){ joinModal.classList.add('show'); }
+  function closeJoin(){ joinModal.classList.remove('show'); }
+  document.getElementById('joinBtn').addEventListener('click', openJoin);
+  document.getElementById('topJoinBtn').addEventListener('click', openJoin);
+  document.getElementById('joinCancel').addEventListener('click', closeJoin);
+  joinModal.addEventListener('click', function(e){
+    if(e.target === joinModal) closeJoin();
+  });
+  document.getElementById('joinSubmit').addEventListener('click', function(){
+    var text = document.getElementById('joinText').value.trim();
+    if(!text){
+      showToast('请先简单描述你的作品方向');
+      return;
+    }
+    document.getElementById('joinText').value = '';
+    closeJoin();
+    showToast('投稿信息已提交，编辑团队将尽快回复');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- ESC 关闭弹窗 ---------- */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      joinModal.classList.remove('show');
+      authorModal.classList.remove('show');
+    }
+  });
+})();
+</script>
+</body>
+</html>
